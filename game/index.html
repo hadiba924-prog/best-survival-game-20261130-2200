@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embervale — Bertahan di Hutan Senja</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #10160f;
+    overflow: hidden;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  }
+  #wrap {
+    position: fixed; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  canvas {
+    display: block;
+    width: min(100vw, 177.78vh);
+    height: min(100vh, 56.25vw);
+    background: #2c4a2a;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.8);
+    image-rendering: auto;
+  }
+  #err {
+    position: fixed; left: 8px; bottom: 8px; z-index: 9;
+    color: #ffb3b3; font: 12px monospace; white-space: pre-wrap;
+    max-width: 90vw; display: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<div id="err"></div>
+<script>
+  // Any runtime error is surfaced into the DOM so a headless play-test can see it.
+  window.__gameErrors = [];
+  window.addEventListener("error", (ev) => {
+    window.__gameErrors.push(String(ev.message || ev.error));
+    const el = document.getElementById("err");
+    el.style.display = "block";
+    el.textContent = window.__gameErrors.join("\n");
+  });
+</script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
