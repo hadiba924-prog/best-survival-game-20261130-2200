@@ -1,8 +1,8 @@
 # 🌲 Embervale — Bertahan di Hutan Senja
 
-[![make.fun bounty](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![rank](https://make.fun/badge/best-survival-game-20261130-2200/hadiba924-prog/best-survival-game-20261130-2200/)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![reward](https://make.fun/badge/best-survival-game-20261130-2200/hadiba924-prog/best-survival-game-20261130-2200/)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![make.fun](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/hadiba924-prog/best-survival-game-20261130-2200/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/hadiba924-prog/best-survival-game-20261130-2200/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
 
 A complete, original 2D survival game that plays offline in a desktop
 browser from its own static files — no network request, no library, no
